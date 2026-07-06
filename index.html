@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FREY SHOP - Your Complete Gaming Destination</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #ff0000;
+            --dark-bg: #1a1a2e;
+            --card-bg: #ffffff;
+            --text-dark: #1a1a2e;
+            --text-light: #ffffff;
+            --gold: #d4a017;
+            --orange: #ff6b00;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f0f1a;
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        /* ========== HEADER ========== */
+        .header {
+            background: linear-gradient(135deg, #ff0000 0%, #cc0000 50%, #1a1a2e 50%, #1a1a2e 100%);
+            position: relative;
+            padding: 15px 0;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, #ff0000 0%, #cc0000 40%, transparent 40%, transparent 60%, #ff0000 60%, #cc0000 100%);
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        }
+
+        .header-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .logo-img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .search-section {
+            flex: 1;
+            max-width: 700px;
+            margin: 0 30px;
+        }
+
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .search-icon {
+            padding: 0 15px;
+            color: #666;
+            font-size: 18px;
+        }
+
+        .search-input {
+            flex: 1;
+            border: none;
+            padding: 12px 10px;
+            font-size: 14px;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            color: #333;
+        }
+
+        .search-input::placeholder {
+            color: #888;
+            font-weight: 500;
+        }
+
+        .enter-btn {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 10px 18px;
+            background: #e8e8e8;
+            border: none;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            color: #555;
+            cursor: pointer;
+            border-left: 1px solid #ddd;
+        }
+
+        .enter-btn img {
+            width: 16px;
+            height: 16px;
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .login-btn {
+            background: #4a90e2;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 6px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+
+        .login-btn:hover {
+            background: #357abd;
+            transform: translateY(-1px);
+        }
+
+        .help-lang {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: white;
+        }
+
+        .help-lang i {
+            font-size: 14px;
+        }
+
+        .flag-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* ========== TAGS SECTION ========== */
+        .tags-section {
+            background: #1a1a2e;
+            padding: 12px 0;
+            border-bottom: 1px solid #2a2a3e;
+        }
+
+        .tags-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .tag-item {
+            background: white;
+            color: #1a1a2e;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .tag-item:hover {
+            background: #ff6b00;
+            color: white;
+        }
+
+        /* ========== NAVIGATION ========== */
+        .main-nav {
+            background: #1a1a2e;
+            padding: 15px 0;
+            border-bottom: 1px solid #2a2a3e;
+        }
+
+        .nav-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #ff6b00;
+        }
+
+        .nav-link.active {
+            color: #ff6b00;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #ff6b00;
+            border-radius: 2px;
+        }
+
+        /* ========== HERO SECTION ========== */
+        .hero-section {
+            position: relative;
+            min-height: 500px;
+            background: url('images/store-bg.png') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.75);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1400px;
+            width: 100%;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .game-card {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 320px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+
+        .game-card-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s;
+        }
+
+        .game-card:hover .game-card-bg {
+            transform: scale(1.05);
+        }
+
+        .game-card-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.1) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .game-card-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+            object-fit: contain;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+        }
+
+        .game-card-title {
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+        }
+
+        .game-card-btn {
+            background: rgba(255,255,255,0.9);
+            color: #1a1a2e;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .game-card-btn:hover {
+            background: #ff6b00;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* ========== TRUST BADGES ========== */
+        .trust-section {
+            background: #1a1a2e;
+            padding: 25px 0;
+            border-bottom: 1px solid #2a2a3e;
+        }
+
+        .trust-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .trust-item i {
+            font-size: 22px;
+            color: #4a90e2;
+        }
+
+        .trust-divider {
+            width: 1px;
+            height: 30px;
+            background: #3a3a4e;
+        }
+
+        /* ========== PRODUCT PAGE (Hidden by default) ========== */
+        .product-page {
+            display: none;
+            position: relative;
+            background: url('images/store-bg.png') center/cover no-repeat;
+            min-height: 600px;
+        }
+
+        .product-page.active {
+            display: block;
+        }
+
+        .product-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.8);
+        }
+
+        .product-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .product-card-top {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .product-icon {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .product-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+
+        .product-card-bottom {
+            background: #b3d9ff;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .product-price {
+            font-size: 16px;
+            font-weight: 700;
+            color: #ff6b00;
+        }
+
+        /* ========== SIDEBAR ========== */
+        .sidebar {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            height: fit-content;
+            position: sticky;
+            top: 20px;
+        }
+
+        .sidebar-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 15px;
+        }
+
+        .rating-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 5px;
+        }
+
+        .rating-number {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1a1a2e;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 3px;
+        }
+
+        .rating-stars img {
+            width: 22px;
+            height: 22px;
+        }
+
+        .rating-count {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-desc {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .sidebar-link {
+            color: #4a90e2;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-link:hover {
+            text-decoration: underline;
+        }
+
+        .stock-info {
+            font-size: 14px;
+            color: #1a1a2e;
+            margin-bottom: 5px;
+        }
+
+        .stock-info span {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .subtotal-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .subtotal-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .subtotal-price {
+            font-size: 20px;
+            font-weight: 800;
+            color: #ff6b00;
+        }
+
+        .buy-section {
+            display: flex;
+            gap: 10px;
+        }
+
+        .cart-btn {
+            width: 50px;
+            height: 50px;
+            border: 2px solid #ff6b00;
+            background: white;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .cart-btn:hover {
+            background: #ff6b00;
+        }
+
+        .cart-btn:hover img {
+            filter: brightness(0) invert(1);
+        }
+
+        .cart-btn img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .buy-btn {
+            flex: 1;
+            background: linear-gradient(135deg, #ff6b00, #ff8533);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,0,0.3);
+        }
+
+        .buy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255,107,0,0.4);
+        }
+
+        /* ========== FOOTER ========== */
+        .footer {
+            background: linear-gradient(135deg, #ff0000 0%, #cc0000 40%, #1a1a2e 40%, #1a1a2e 100%);
+            position: relative;
+            padding: 40px 0 20px;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                linear-gradient(135deg, #ff0000 0%, #cc0000 35%, transparent 35%, transparent 65%, #ff0000 65%, #cc0000 100%);
+        }
+
+        .footer-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1.5fr;
+            gap: 40px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #d4a017;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #ff6b00;
+        }
+
+        .footer-logo-section {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-logo img {
+            width: 65px;
+            height: 65px;
+        }
+
+        .footer-logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: white;
+        }
+
+        .footer-tagline {
+            font-size: 12px;
+            color: #aaa;
+            margin-bottom: 10px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+        }
+
+        .footer-social a:hover {
+            transform: scale(1.1);
+        }
+
+        .footer-social img {
+            width: 24px;
+            height: 24px;
+            filter: brightness(0) invert(1);
+        }
+
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .payment-item {
+            background: white;
+            border-radius: 8px;
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 45px;
+        }
+
+        .payment-item img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .security-badges {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .security-badges img {
+            height: 45px;
+            object-fit: contain;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding: 20px;
+            color: #888;
+            font-size: 12px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 1200px) {
+            .hero-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .product-content {
+                grid-template-columns: 1.5fr 1fr;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-inner {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+            .search-section {
+                order: 3;
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+            }
+            .hero-content {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+                margin: 0 auto;
+            }
+            .product-content {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+            }
+            .footer-inner {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-inner {
+                gap: 20px;
+                overflow-x: auto;
+                padding-bottom: 5px;
+            }
+            .nav-link {
+                font-size: 14px;
+                white-space: nowrap;
+            }
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .trust-inner {
+                gap: 20px;
+            }
+            .trust-divider {
+                display: none;
+            }
+            .footer-inner {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .game-card {
+                height: 280px;
+            }
+            .header-right {
+                gap: 10px;
+            }
+            .help-lang span {
+                display: none;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo-text {
+                font-size: 20px;
+            }
+            .logo-img {
+                width: 55px;
+                height: 55px;
+            }
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            .game-card-title {
+                font-size: 22px;
+            }
+            .tags-inner {
+                gap: 6px;
+            }
+            .tag-item {
+                padding: 5px 10px;
+                font-size: 11px;
+            }
+            .payment-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* ========== LOGIN MODAL ========== */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .login-modal {
+            background: linear-gradient(145deg, #1a1a2e 0%, #252540 100%);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            position: relative;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.05);
+            animation: slideUp 0.4s ease;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: #888;
+            font-size: 28px;
+            cursor: pointer;
+            transition: color 0.3s;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .modal-close:hover {
+            color: white;
+            background: rgba(255,255,255,0.1);
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .login-logo {
+            width: 90px;
+            height: 90px;
+            margin-bottom: 15px;
+            filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+        }
+
+        .login-title {
+            font-size: 26px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        .login-subtitle {
+            font-size: 14px;
+            color: #888;
+        }
+
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #aaa;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-input-wrapper {
+            position: relative;
+        }
+
+        .form-input-wrapper i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+            font-size: 16px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 14px 15px 14px 45px;
+            border: 2px solid #2a2a4e;
+            border-radius: 12px;
+            background: #0f0f1a;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .form-input:focus {
+            border-color: #ff6b00;
+            box-shadow: 0 0 0 4px rgba(255,107,0,0.15);
+        }
+
+        .form-input::placeholder {
+            color: #555;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #666;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 5px;
+        }
+
+        .password-toggle:hover {
+            color: #ff6b00;
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+        }
+
+        .remember-me {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #aaa;
+            cursor: pointer;
+        }
+
+        .remember-me input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #ff6b00;
+            cursor: pointer;
+        }
+
+        .forgot-link {
+            color: #ff6b00;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .forgot-link:hover {
+            color: #ff8533;
+            text-decoration: underline;
+        }
+
+        .login-submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #ff6b00, #ff8533);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 20px rgba(255,107,0,0.3);
+            margin-top: 5px;
+        }
+
+        .login-submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(255,107,0,0.4);
+        }
+
+        .login-divider {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+            color: #555;
+            font-size: 13px;
+        }
+
+        .login-divider::before,
+        .login-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #2a2a4e;
+        }
+
+        .social-login {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            border: 2px solid #2a2a4e;
+            border-radius: 12px;
+            background: transparent;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .social-btn:hover {
+            border-color: #ff6b00;
+            background: rgba(255,107,0,0.1);
+        }
+
+        .social-btn i {
+            font-size: 18px;
+        }
+
+        .social-btn.google i { color: #ea4335; }
+        .social-btn.discord i { color: #5865F2; }
+
+        .register-text {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .register-text a {
+            color: #ff6b00;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .register-text a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .login-modal {
+                margin: 15px;
+                padding: 30px 20px;
+            }
+            .login-logo {
+                width: 70px;
+                height: 70px;
+            }
+            .login-title {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo-section">
+                <img src="images/logo.png" alt="FREY SHOP" class="logo-img">
+                <span class="logo-text">FREY SHOP</span>
+            </div>
+            <div class="search-section">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="Cari Game, Diamond, Hero....">
+                    <button class="enter-btn">
+                        ENTER <img src="images/enter.png" alt="Enter">
+                    </button>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="help-lang">
+                    <i class="fas fa-question-circle"></i>
+                    <span>Bantuan</span>
+                    <img src="images/flag.png" alt="ID" class="flag-icon">
+                    <span>ID - IDR</span>
+                    <img src="images/flag.png" alt="ID" class="flag-icon">
+                </div>
+                <button class="login-btn" onclick="openLogin()">Masuk</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- TAGS -->
+    <div class="tags-section">
+        <div class="tags-inner">
+            <div class="tag-item">Robux 5 hari</div>
+            <div class="tag-item">plants vs brainrots</div>
+            <div class="tag-item">Akun Free Fire</div>
+            <div class="tag-item">Fish it</div>
+            <div class="tag-item">Diamond ML</div>
+            <div class="tag-item">Hok</div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-link active" onclick="showHome()">Kategori</a>
+            <a href="#" class="nav-link" onclick="showProducts('steam')">Steam Voucher</a>
+            <a href="#" class="nav-link" onclick="showProducts('ml')">Mobile Legends WDP</a>
+            <a href="#" class="nav-link" onclick="showProducts('ff')">Free Fire Diamonds</a>
+        </div>
+    </nav>
+
+    <!-- HERO / HOME PAGE -->
+    <section class="hero-section" id="homePage">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <!-- Steam Card -->
+            <div class="game-card" onclick="showProducts('steam')">
+                <div class="game-card-bg" style="background-image: url('images/steam-bg.png');"></div>
+                <div class="game-card-overlay">
+                    <img src="images/steam-icon.png" alt="Steam" class="game-card-icon">
+                    <h3 class="game-card-title">Steam</h3>
+                    <button class="game-card-btn">Cek Sekarang!</button>
+                </div>
+            </div>
+            <!-- Mobile Legends Card -->
+            <div class="game-card" onclick="showProducts('ml')">
+                <div class="game-card-bg" style="background-image: url('images/ml-bg.png');"></div>
+                <div class="game-card-overlay">
+                    <img src="images/ml-logo.png" alt="Mobile Legends" class="game-card-icon">
+                    <h3 class="game-card-title" style="font-size: 22px;">Mobile Legends</h3>
+                    <button class="game-card-btn">Cek Sekarang!</button>
+                </div>
+            </div>
+            <!-- Free Fire Card -->
+            <div class="game-card" onclick="showProducts('ff')">
+                <div class="game-card-bg" style="background-image: url('images/ff-bg.jpg');"></div>
+                <div class="game-card-overlay">
+                    <img src="images/ff-logo.png" alt="Free Fire" class="game-card-icon">
+                    <h3 class="game-card-title">Free Fire</h3>
+                    <button class="game-card-btn">Cek Sekarang!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT PAGES -->
+    <section class="product-page" id="steamPage">
+        <div class="product-overlay"></div>
+        <div class="product-content">
+            <div class="product-grid" id="steamGrid"></div>
+            <div class="sidebar">
+                <h3 class="sidebar-title">Ulasan dan rating</h3>
+                <div class="rating-section">
+                    <span class="rating-number">4.99</span>
+                    <div class="rating-stars">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                    </div>
+                </div>
+                <p class="rating-count">Berdasarkan total 7.01jt rating</p>
+                <p class="sidebar-desc">Untuk meredeem kode Steam Wallet, kamu bisa melakukannya melalui...</p>
+                <a href="#" class="sidebar-link">Lihat Deskripsi Produk</a>
+                <p class="stock-info">Stok: <span>999+</span></p>
+                <div class="subtotal-section">
+                    <span class="subtotal-label">Subtotal</span>
+                    <span class="subtotal-price" id="steamSubtotal">IDR 6.170</span>
+                </div>
+                <div class="buy-section">
+                    <button class="cart-btn"><img src="images/cart.png" alt="Cart"></button>
+                    <button class="buy-btn">Beli</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-page" id="mlPage">
+        <div class="product-overlay"></div>
+        <div class="product-content">
+            <div class="product-grid" id="mlGrid"></div>
+            <div class="sidebar">
+                <h3 class="sidebar-title">Ulasan dan rating</h3>
+                <div class="rating-section">
+                    <span class="rating-number">4.99</span>
+                    <div class="rating-stars">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                    </div>
+                </div>
+                <p class="rating-count">Berdasarkan total 7.01jt rating</p>
+                <p class="sidebar-desc">Untuk mengklaim diamond ml, kamu bisa melakukannya melalui...</p>
+                <a href="#" class="sidebar-link">Lihat Deskripsi Produk</a>
+                <p class="stock-info">Stok: <span>999+</span></p>
+                <div class="subtotal-section">
+                    <span class="subtotal-label">Subtotal</span>
+                    <span class="subtotal-price" id="mlSubtotal">IDR 6.170</span>
+                </div>
+                <div class="buy-section">
+                    <button class="cart-btn"><img src="images/cart.png" alt="Cart"></button>
+                    <button class="buy-btn">Beli</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-page" id="ffPage">
+        <div class="product-overlay"></div>
+        <div class="product-content">
+            <div class="product-grid" id="ffGrid"></div>
+            <div class="sidebar">
+                <h3 class="sidebar-title">Ulasan dan rating</h3>
+                <div class="rating-section">
+                    <span class="rating-number">4.99</span>
+                    <div class="rating-stars">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                        <img src="images/star.png" alt="star">
+                    </div>
+                </div>
+                <p class="rating-count">Berdasarkan total 7.01jt rating</p>
+                <p class="sidebar-desc">Untuk mengklaim diamond ff, kamu bisa melakukannya melalui...</p>
+                <a href="#" class="sidebar-link">Lihat Deskripsi Produk</a>
+                <p class="stock-info">Stok: <span>999+</span></p>
+                <div class="subtotal-section">
+                    <span class="subtotal-label">Subtotal</span>
+                    <span class="subtotal-price" id="ffSubtotal">IDR 6.170</span>
+                </div>
+                <div class="buy-section">
+                    <button class="cart-btn"><img src="images/cart.png" alt="Cart"></button>
+                    <button class="buy-btn">Beli</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BADGES -->
+    <section class="trust-section">
+        <div class="trust-inner">
+            <div class="trust-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Transaksi Aman</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+                <i class="fas fa-money-bill-wave"></i>
+                <span>Garansi Uang Kembali</span>
+            </div>
+            <div class="trust-divider"></div>
+            <div class="trust-item">
+                <i class="fas fa-headset"></i>
+                <span>Bantuan Customer Care 24/7</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <!-- Layanan Pelanggan -->
+            <div class="footer-section">
+                <h4 class="footer-section-title">Layanan Pelanggan</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Hubungi Kami</a></li>
+                    <li><a href="#">Pusat Bantuan (FAQ)</a></li>
+                    <li><a href="#">Status Pesanan</a></li>
+                    <li><a href="#">Cara Beli</a></li>
+                </ul>
+                <div class="footer-logo-section" style="margin-top: 20px;">
+                    <div class="footer-logo">
+                        <img src="images/logo.png" alt="FREY SHOP">
+                        <span class="footer-logo-text">FREY SHOP</span>
+                    </div>
+                    <p class="footer-tagline">Your Complete Gaming Destination</p>
+                    <div class="footer-social">
+                        <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+                        <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+                        <a href="#"><img src="images/whatsapp.png" alt="WhatsApp"></a>
+                        <a href="#"><img src="images/discord.png" alt="Discord"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informasi Hukum -->
+            <div class="footer-section">
+                <h4 class="footer-section-title">Informasi Hukum</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Syarat & Ketentuan</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                    <li><a href="#">Syarat Layanan</a></li>
+                </ul>
+            </div>
+
+            <!-- Metode Pembayaran -->
+            <div class="footer-section">
+                <h4 class="footer-section-title">Metode Pembayaran</h4>
+                <div class="payment-grid">
+                    <div class="payment-item"><img src="images/bca.png" alt="BCA"></div>
+                    <div class="payment-item"><img src="images/mandiri.png" alt="Mandiri"></div>
+                    <div class="payment-item"><img src="images/gopay.png" alt="GoPay"></div>
+                    <div class="payment-item"><img src="images/mastercard.png" alt="MasterCard"></div>
+                    <div class="payment-item"><img src="images/bni.png" alt="BNI"></div>
+                    <div class="payment-item"><img src="images/dana.png" alt="DANA"></div>
+                    <div class="payment-item"><img src="images/ovo.png" alt="OVO"></div>
+                    <div class="payment-item"><img src="images/qris.png" alt="QRIS"></div>
+                </div>
+                <div class="security-badges">
+                    <img src="images/secured.png" alt="Secured Security">
+                    <img src="images/trusted.png" alt="Trusted Merchant">
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> 2026 FREY SHOP. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Product data
+        const products = {
+            steam: [
+                { name: 'IDR 6.000', price: 'IDR 6.170', icon: 'images/steam-icon.png' },
+                { name: 'IDR 8.000', price: 'IDR 8.280', icon: 'images/steam-icon.png' },
+                { name: 'IDR 10.000', price: 'IDR 12.300', icon: 'images/steam-icon.png' },
+                { name: 'IDR 12.000', price: 'IDR 12.188', icon: 'images/steam-icon.png' },
+                { name: 'IDR 45.000', price: 'IDR 45.100', icon: 'images/steam-icon.png' },
+                { name: 'IDR 60.000', price: 'IDR 60.700', icon: 'images/steam-icon.png' },
+                { name: 'IDR 90.000', price: 'IDR 90.500', icon: 'images/steam-icon.png' },
+                { name: 'IDR 120.000', price: 'IDR 121.267', icon: 'images/steam-icon.png' },
+                { name: 'IDR 250.000', price: 'IDR 250.750', icon: 'images/steam-icon.png' },
+            ],
+            ml: [
+                { name: 'IDR 6.000', price: 'IDR 6.170', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 8.000', price: 'IDR 8.280', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 10.000', price: 'IDR 12.300', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 12.000', price: 'IDR 12.188', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 45.000', price: 'IDR 45.100', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 60.000', price: 'IDR 60.700', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 90.000', price: 'IDR 90.500', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 120.000', price: 'IDR 121.267', icon: 'images/ml-diamond.png' },
+                { name: 'IDR 250.000', price: 'IDR 250.750', icon: 'images/ml-diamond.png' },
+            ],
+            ff: [
+                { name: 'IDR 6.000', price: 'IDR 6.170', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 8.000', price: 'IDR 8.280', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 10.000', price: 'IDR 12.300', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 12.000', price: 'IDR 12.188', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 45.000', price: 'IDR 45.100', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 60.000', price: 'IDR 60.700', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 90.000', price: 'IDR 90.500', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 120.000', price: 'IDR 121.267', icon: 'images/ff-diamond.png' },
+                { name: 'IDR 250.000', price: 'IDR 250.750', icon: 'images/ff-diamond.png' },
+            ]
+        };
+
+        let selectedPrice = 'IDR 6.170';
+
+        function renderProducts(type) {
+            const grid = document.getElementById(type + 'Grid');
+            const items = products[type];
+            grid.innerHTML = items.map((item, index) => `
+                <div class="product-card" onclick="selectProduct('${type}', '${item.price}', this)">
+                    <div class="product-card-top">
+                        <img src="${item.icon}" alt="${type}" class="product-icon">
+                        <span class="product-name">${item.name}</span>
+                    </div>
+                    <div class="product-card-bottom">
+                        <span class="product-price">${item.price}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function selectProduct(type, price, element) {
+            document.querySelectorAll('#' + type + 'Grid .product-card').forEach(card => {
+                card.style.border = 'none';
+                card.style.transform = '';
+            });
+            element.style.border = '3px solid #ff6b00';
+            element.style.transform = 'translateY(-5px)';
+            document.getElementById(type + 'Subtotal').textContent = price;
+        }
+
+        function showHome() {
+            document.getElementById('homePage').style.display = 'flex';
+            document.getElementById('steamPage').classList.remove('active');
+            document.getElementById('mlPage').classList.remove('active');
+            document.getElementById('ffPage').classList.remove('active');
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            document.querySelector('.nav-link').classList.add('active');
+        }
+
+        function showProducts(type) {
+            document.getElementById('homePage').style.display = 'none';
+            document.getElementById('steamPage').classList.remove('active');
+            document.getElementById('mlPage').classList.remove('active');
+            document.getElementById('ffPage').classList.remove('active');
+            document.getElementById(type + 'Page').classList.add('active');
+
+            document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+            event.target.classList.add('active');
+
+            renderProducts(type);
+
+            // Select first product by default
+            setTimeout(() => {
+                const firstCard = document.querySelector('#' + type + 'Grid .product-card');
+                if (firstCard) selectProduct(type, products[type][0].price, firstCard);
+            }, 100);
+        }
+
+        // Initialize
+        renderProducts('steam');
+        renderProducts('ml');
+        renderProducts('ff');
+
+        // Login Modal Functions
+        function openLogin() {
+            document.getElementById('loginModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLogin() {
+            document.getElementById('loginModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function togglePassword() {
+            const passwordInput = document.getElementById('loginPassword');
+            const eyeIcon = document.getElementById('eyeIcon');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            // Simulate login
+            const btn = e.target.querySelector('.login-submit-btn');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Memuat...';
+            btn.disabled = true;
+            setTimeout(() => {
+                closeLogin();
+                btn.innerHTML = 'Masuk';
+                btn.disabled = false;
+                alert('Login berhasil! Selamat datang di FREY SHOP.');
+            }, 1500);
+        }
+
+        // Close modal on overlay click
+        document.getElementById('loginModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeLogin();
+            }
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLogin();
+            }
+        });
+    </script>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="login-modal">
+            <button class="modal-close" onclick="closeLogin()">&times;</button>
+            <div class="login-header">
+                <img src="images/logo.png" alt="FREY SHOP" class="login-logo">
+                <h2 class="login-title">Selamat Datang</h2>
+                <p class="login-subtitle">Masuk ke akun FREY SHOP Anda</p>
+            </div>
+            <form class="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label class="form-label">Email / Username</label>
+                    <div class="form-input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="text" class="form-input" placeholder="Masukkan email atau username" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="form-input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" class="form-input" id="loginPassword" placeholder="Masukkan password" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword()">
+                            <i class="fas fa-eye" id="eyeIcon"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        <span>Ingat saya</span>
+                    </label>
+                    <a href="#" class="forgot-link">Lupa Password?</a>
+                </div>
+                <button type="submit" class="login-submit-btn">Masuk</button>
+            </form>
+            <div class="login-divider">atau masuk dengan</div>
+            <div class="social-login">
+                <button class="social-btn google">
+                    <i class="fab fa-google"></i>
+                    Google
+                </button>
+                <button class="social-btn discord">
+                    <i class="fab fa-discord"></i>
+                    Discord
+                </button>
+            </div>
+            <p class="register-text">
+                Belum punya akun? <a href="#">Daftar Sekarang</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
